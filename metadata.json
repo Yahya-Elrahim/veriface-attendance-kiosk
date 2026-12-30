@@ -1,0 +1,6 @@
+{
+  "name": "Lumilac Attendance System",
+  "description": "Futuristic On-Device Face Recognition Attendance & Access Control system for Lumilac with dual-role personnel security portal, real-time ML Kit biometric detection, and English/Arabic RTL localization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
